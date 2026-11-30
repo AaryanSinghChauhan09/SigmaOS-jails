@@ -218,7 +218,10 @@ mod tests {
         reg.stop("db-jail").unwrap();
         let removed = reg.remove("db-jail").unwrap();
         // Assert
-        assert!(matches!(running_remove, Err(JailError::RemoveWhileRunning(_))));
+        assert!(matches!(
+            running_remove,
+            Err(JailError::RemoveWhileRunning(_))
+        ));
         assert_eq!(removed.id, "db-jail");
         assert!(reg.get("db-jail").is_none());
     }
