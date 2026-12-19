@@ -1,6 +1,6 @@
 ---
 name: sigmaos-jails-maintenance
-description: Maintain SigmaOS-jails (system): SigmaOS Jails — lightweight process, filesystem, and capability isolation
+description: "Maintain SigmaOS-jails (system): SigmaOS Jails — lightweight process, filesystem, and capability isolation"
 ---
 
 # SigmaOS-jails Maintenance & Parity Skill
