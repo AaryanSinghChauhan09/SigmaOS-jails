@@ -22,10 +22,10 @@ sigma-jail --help
 
 Related SigmaOS **security** repositories:
 
-- [SigmaOS-recovery-system](../SigmaOS-recovery-system/README.md) — SigmaOS snapshot & recovery manager
-- [SigmaOS-rollback](../SigmaOS-rollback/README.md) — SigmaOS atomic transaction rollback
-- [SigmaOS-zfs-integration](../SigmaOS-zfs-integration/README.md) — SigmaOS ZFS dataset & snapshot integration
-- [SigmaOS-pkg-core](../SigmaOS-pkg-core/README.md) — SigmaOS core package manager
+- [SigmaOS-recovery-system](https://github.com/AaryanSinghChauhan09/SigmaOS-recovery-system) — SigmaOS snapshot & recovery manager
+- [SigmaOS-rollback](https://github.com/AaryanSinghChauhan09/SigmaOS-rollback) — SigmaOS atomic transaction rollback
+- [SigmaOS-zfs-integration](https://github.com/AaryanSinghChauhan09/SigmaOS-zfs-integration) — SigmaOS ZFS dataset & snapshot integration
+- [SigmaOS-pkg-core](https://github.com/AaryanSinghChauhan09/SigmaOS-pkg-core) — SigmaOS core package manager
 
 ## License
 GPL-3.0-or-later
