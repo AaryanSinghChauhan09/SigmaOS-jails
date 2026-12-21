@@ -4,7 +4,7 @@ SigmaOS Jails — lightweight process, filesystem, and capability isolation
 
 ## Overview
 
-`SigmaOS-jails` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-jails` — SigmaOS Jails — lightweight process, filesystem, and capability isolation. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
