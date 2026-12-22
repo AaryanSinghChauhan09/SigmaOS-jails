@@ -6,7 +6,7 @@ SigmaOS Jails — lightweight process, filesystem, and capability isolation
 
 SigmaOS-jails is a SigmaOS component. **Category:** security
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-jails`
 
 **Depends on:** (none)
 
