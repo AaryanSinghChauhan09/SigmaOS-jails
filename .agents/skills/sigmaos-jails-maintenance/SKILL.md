@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-jails` code, tests, manifests, or doc
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "sigmajails" |
+| **Provides** | "sigmaos-jails" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
