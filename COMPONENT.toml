@@ -9,4 +9,4 @@ provides = ["sigmaos-jails"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"
