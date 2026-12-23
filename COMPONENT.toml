@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-jails"
 version = "0.1.0"
-category = "security"
+category = "Virtualization"
 description = "SigmaOS Jails — lightweight process, filesystem, and capability isolation"
 language = "rust"
 license = "GPL-3.0-or-later"
