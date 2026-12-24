@@ -1,10 +1,10 @@
 # SigmaOS-jails
 
-SigmaOS Jails — lightweight process, filesystem, and capability isolation
+Jails — lightweight process, filesystem, and capability isolation
 
 ## Overview
 
-`SigmaOS-jails` — SigmaOS Jails — lightweight process, filesystem, and capability isolation. It follows the fleet-wide
+`SigmaOS-jails` — Jails — lightweight process, filesystem, and capability isolation. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

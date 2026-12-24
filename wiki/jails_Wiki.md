@@ -1,6 +1,6 @@
 # SigmaOS-jails Component Wiki
 
-SigmaOS Jails — lightweight process, filesystem, and capability isolation
+Jails — lightweight process, filesystem, and capability isolation
 
 ## Overview
 

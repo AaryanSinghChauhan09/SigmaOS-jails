@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS Jails — lightweight process, filesystem, and capability isolation
+- **Description:** Jails — lightweight process, filesystem, and capability isolation
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-jails` · Version `0.1.0` · Kind `-jails` · Category `security`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** Yes

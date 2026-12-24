@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-jails"
-description = "SigmaOS Jails — lightweight process, filesystem, and capability isolation"
+description = "Jails — lightweight process, filesystem, and capability isolation"
 
 [[bin]]
 name = "sigmaos-jails"

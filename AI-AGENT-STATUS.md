@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-jails
-- **Description:** SigmaOS Jails — lightweight process, filesystem, and capability isolation
+- **Description:** Jails — lightweight process, filesystem, and capability isolation
 - **Implementation:** Rust — 2 source file(s), ~441 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1

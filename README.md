@@ -1,6 +1,6 @@
 # SigmaOS-jails
 
-**SigmaOS Jails — lightweight process, filesystem, and capability isolation**
+**Jails — lightweight process, filesystem, and capability isolation**
 
 Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
 
@@ -27,10 +27,10 @@ sigma-jail --help
 
 Related SigmaOS **security** repositories:
 
-- [SigmaOS-recovery-system](https://github.com/AaryanSinghChauhan09/SigmaOS-recovery-system) — SigmaOS snapshot & recovery manager
-- [SigmaOS-rollback](https://github.com/AaryanSinghChauhan09/SigmaOS-rollback) — SigmaOS atomic transaction rollback
-- [SigmaOS-zfs-integration](https://github.com/AaryanSinghChauhan09/SigmaOS-zfs-integration) — SigmaOS ZFS dataset & snapshot integration
-- [SigmaOS-pkg-core](https://github.com/AaryanSinghChauhan09/SigmaOS-pkg-core) — SigmaOS core package manager
+- [SigmaOS-recovery-system](https://github.com/AaryanSinghChauhan09/SigmaOS-recovery-system) — System recovery and rollback system
+- [SigmaOS-rollback](https://github.com/AaryanSinghChauhan09/SigmaOS-rollback) — System rollback: BTRFS snapshot management, pre-update snapshots, restore on failure
+- [SigmaOS-zfs-integration](https://github.com/AaryanSinghChauhan09/SigmaOS-zfs-integration) — ZFS dataset and snapshot manager — add/remove datasets, snapshot targets, per-pool views, retention validation
+- [SigmaOS-pkg-core](https://github.com/AaryanSinghChauhan09/SigmaOS-pkg-core) — Package format core — name/version validation, dependency parsing, version-constraint matching
 
 ## License
 GPL-3.0-or-later
