@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-jails
 - **Description:** Jails — lightweight process, filesystem, and capability isolation
-- **Implementation:** Rust — 2 source file(s), ~441 LOC + 1 shell script(s), ~79 LOC
+- **Implementation:** Rust — 2 source file(s), ~441 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** skills: add Kali Linux benchmarks to parity skill (2026-12-24)
+- **Last commit:** docs(wiki): add _Sidebar.md navigation generated from wiki pages (2027-01-01)
 - **Working tree:** clean
 
 ## Connection status
