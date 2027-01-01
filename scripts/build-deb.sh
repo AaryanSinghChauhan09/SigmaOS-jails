@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Jails — lightweight process, filesystem, and capability isolation
- Jails — lightweight process, filesystem, and capability isolation
+ SigmaOS component: Jails — lightweight process, filesystem, and capability isolation
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
