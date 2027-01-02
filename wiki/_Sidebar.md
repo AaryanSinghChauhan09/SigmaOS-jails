@@ -1,6 +1,7 @@
 ## SigmaOS-jails
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-jails — Development Plan
 - [jails_Wiki](jails_Wiki.md) — SigmaOS-jails Component Wiki
 
 ## Fleet
